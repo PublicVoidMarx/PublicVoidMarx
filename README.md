@@ -1,6 +1,8 @@
 # Hola, soy Luciano Criscuolo 👋
 
-Desarrollador full-stack freelance en **San Juan, Argentina**. Hago sistemas a medida para negocios: turnos online, tiendas con pagos y apps de gestión, de la base de datos al deploy.
+Desarrollador full-stack freelance. Hago sistemas a medida para negocios: turnos online, tiendas con pagos y apps de gestión, de la base de datos al deploy.
+
+🌐 Portfolio: [luciano-criscuolo.vercel.app](https://luciano-criscuolo.vercel.app)
 
 📫 [luchigroso9@gmail.com](mailto:luchigroso9@gmail.com) · Disponible para proyectos y para trabajar en equipo.
 
@@ -31,4 +33,4 @@ Desarrollador full-stack freelance en **San Juan, Argentina**. Hago sistemas a m
 
 ## 📈 Ahora
 
-Sumando clínicas y comercios de San Juan a sistemas de turnos online, y buscando un equipo donde crecer en backend.
+Sumando clínicas y comercios a sistemas de turnos online, y buscando un equipo donde crecer en backend.
